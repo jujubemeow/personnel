@@ -85,6 +85,6 @@ Les couleurs ont été changées et les images découpées pour la présentation
 - Pages 1 et 10 : [tasse hexagonale à la grue](http://hdl.handle.net/10934/RM0001.COLLECT.23237), vers 1700, AK-RBK-14763
 - Page 19 : [théière en forme de cloche à rameaux fleuris](https://hdl.handle.net/10934/RM0001.COLLECT.2529), vers 1700-1724, AK-RBK-14942-A
 
-**Horloge** (page 7) : provenance à vérifier.
+**Horloge** (page 7) : [horloge de cheminée](https://www.metmuseum.org/art/collection/search/204556), John et Myles Brockbanks, Londres, vers 1791-1806, Metropolitan Museum of Art, New York (domaine public, CC0)
 
 **Polices :** Cardo, Lora, Noto Serif CJK SC et Zhi Mang Xing (licence OFL) ; FreeSerif (GPL avec exception pour les polices).
