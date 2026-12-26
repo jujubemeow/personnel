@@ -71,7 +71,7 @@ Le fichier hors ligne est une copie de `site/` : après une modification dans `s
 
 **Peintures**
 
-- Page 5 : Xu Yang, *Pékin en 1767* ; portrait ancien d'un fonctionnaire
+- Page 5 : Xu Yang, *Pékin en 1767* ; portrait de Jiang Shunfu, dynastie Ming, Musée de Nankin
 - Page 10 : *Dames à la coiffure fleurie*, attribué à Zhou Fang, Musée provincial du Liaoning
 - Page 12 : Huizong des Song, *Pinsons et bambous* ; deux scènes d'été et d'hiver de la dynastie Song
 - Page 13 : cheval de Zhao Mengfu, dynastie Yuan
@@ -79,6 +79,12 @@ Le fichier hors ligne est une copie de `site/` : après une modification dans `s
 
 Les couleurs ont été changées et les images découpées pour la présentation.
 
-**Photos des théières et de la tasse** (pages 1, 10 et 19) : provenance à vérifier.
+**Porcelaines bleu et blanc**, Chine, Rijksmuseum, Amsterdam (domaine public, CC0)
+
+- Page 1 : [théière à cartouches en forme de feuilles](http://hdl.handle.net/10934/RM0001.COLLECT.2532), vers 1700-1724, AK-RBK-16309-A
+- Pages 1 et 10 : [tasse hexagonale à la grue](http://hdl.handle.net/10934/RM0001.COLLECT.23237), vers 1700, AK-RBK-14763
+- Page 19 : [théière en forme de cloche à rameaux fleuris](https://hdl.handle.net/10934/RM0001.COLLECT.2529), vers 1700-1724, AK-RBK-14942-A
+
+**Horloge** (page 7) : provenance à vérifier.
 
 **Polices :** Cardo, Lora, Noto Serif CJK SC et Zhi Mang Xing (licence OFL) ; FreeSerif (GPL avec exception pour les polices).
