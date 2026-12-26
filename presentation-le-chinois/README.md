@@ -8,16 +8,15 @@ Présentation interactive en français sur la langue chinoise : une couverture e
 
 ## Ouvrir la présentation
 
-**Le plus simple :** télécharger [`Le-chinois-hors-ligne.html`](Le-chinois-hors-ligne.html) (bouton « Download raw file » sur GitHub), puis l'ouvrir dans Chrome. Tout est dans ce fichier : pas besoin d'Internet.
+**En ligne :** <https://jujubemeow.github.io/personnel/presentation-le-chinois/>
 
-**La version web** est dans [`site/`](site/). Elle doit passer par un serveur, par exemple :
+**Sans Internet :** télécharger [`Le-chinois-hors-ligne.html`](Le-chinois-hors-ligne.html) (bouton « Download raw file » sur GitHub), puis l'ouvrir dans Chrome. Tout est dans ce fichier.
+
+Si on ouvre `index.html` directement par un double-clic, des effets manquent aux pages 1 et 7. Pour l'essayer sur son ordinateur, il faut un serveur :
 
 ```bash
-cd site
 python3 -m http.server 8000
 ```
-
-puis ouvrir <http://localhost:8000>. Si on ouvre `site/index.html` par un double-clic, des effets manquent aux pages 1 et 7.
 
 ## Commandes
 
@@ -57,15 +56,14 @@ Un clic sur un mot chinois ou sur sa prononciation le fait lire à voix haute. L
 ```text
 presentation-le-chinois/
 ├── README.md
+├── index.html                   textes, mise en page et animations
+├── img/
+├── fonts/
 ├── apercu.jpg
-├── Le-chinois-hors-ligne.html   la présentation en un seul fichier
-└── site/
-    ├── index.html               textes, mise en page et animations
-    ├── img/
-    └── fonts/
+└── Le-chinois-hors-ligne.html   la présentation en un seul fichier
 ```
 
-Le fichier hors ligne est une copie de `site/` : après une modification dans `site/`, il faut le refaire.
+Le fichier hors ligne est une copie de la version web : après une modification, il faut le refaire.
 
 ## Sources
 
