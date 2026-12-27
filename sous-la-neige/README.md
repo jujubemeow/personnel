@@ -2,9 +2,9 @@
 
 *Un livre animé en papier découpé, à ouvrir dans le navigateur*
 
-Une maison bleue et blanche sous la neige, vue de devant puis de derrière, et un chat noir et blanc qui joue autour. Quand on tourne la page, la maison se plie et se redresse avec elle, comme dans un vrai livre pop-up.
+Une maison bleue et blanche sur sa pente enneigée, et un chat noir et blanc qui joue autour. Quand on ouvre la couverture, la maison se redresse avec la page, comme dans un vrai livre pop-up. On peut ensuite en faire le tour complet.
 
-![La couverture, le devant, le derrière et la nuit](apercu.jpg)
+![La couverture, le côté rue, le côté jardin et la nuit](apercu.jpg)
 
 ## Ouvrir le livre
 
@@ -24,20 +24,22 @@ puis ouvrir <http://localhost:8000/sous-la-neige/> si la commande est lancée à
 
 | Geste | Action |
 | --- | --- |
-| Tirer le bord d'une page, `←` `→` ou les boutons | tourner la page |
-| Glisser sur le reste de l'image | tourner autour de la maison |
+| Bouton « Ouvrir le livre » / « Fermer le livre », ou tirer la couverture | ouvrir et fermer le livre |
+| Glisser | tourner autour de la maison, sans limite |
+| `←` `→` | tourner d'un huitième de tour |
 | Molette ou deux doigts | zoomer |
 | Curseur « Lumière » | passer de l'aube à la nuit |
-| Toucher une fenêtre | l'allumer ou l'éteindre |
+| Toucher une fenêtre ou la lanterne de l'atelier | l'allumer ou l'éteindre |
 | Toucher la neige | appeler le chat |
 | Toucher le chat | il saute ou se roule dans la neige |
 | Toucher un arbre | le secouer |
 
-## Pages
+## Ce qu'on y voit
 
-1. **Couverture** : l'arrière de la maison, vu d'un peu plus haut. Le chat dort en boule sur le toit.
-2. **Devant** : le porche et son tas de bois, la couronne, le bac rayé, les hortensias séchés.
-3. **Derrière** : le long balcon blanc, la balancelle, le chemin déneigé, la clôture que le chat saute.
+- **La couverture** : l'arrière de la maison, vu d'un peu plus haut. Le chat dort en boule sur le toit.
+- **Côté rue** : un seul étage, le porche et son tas de bois, la couronne, le bac rayé, les hortensias séchés.
+- **Côté jardin** : le terrain descend, la maison a deux étages. On y trouve le grand balcon blanc, la balancelle et la clôture que le chat saute.
+- **L'atelier** : bardage bleu clair, porte blanche à deux battants, et un appentis à planches bleues et blanches.
 
 ## Contenu du dossier
 
@@ -55,7 +57,8 @@ Il n'y a aucune image dans la page : les pièces de papier, la couverture et le 
 | --- | --- |
 | les couleurs du papier | `const C` |
 | la lumière selon l'heure | `const SKY` |
-| la page de devant, la page de derrière | `function front()`, `function back()` |
+| la maison, l'atelier et les arbres | `function home()` |
+| la pente du terrain | `const hill` |
 | la couverture | `function paintCover()` |
 | la taille du chat | `SIZE` |
 | ce que fait le chat | `class Cat` |
