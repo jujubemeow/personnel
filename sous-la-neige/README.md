@@ -2,7 +2,7 @@
 
 *Un livre animé en papier découpé, à ouvrir dans le navigateur*
 
-Une maison bleue et blanche en haut de sa pente enneigée, un ponton, un grand lac gelé, et un chat noir et blanc qui joue autour. Quand on ouvre la couverture, un rabat se déplie derrière la maison et devient le jardin qui descend jusqu'au lac, puis la maison se redresse, comme dans un vrai livre pop-up. On peut ensuite en faire le tour complet.
+Une maison bleue et blanche en haut de sa pente enneigée, un ponton, un grand lac gelé, et un chat noir et blanc qui joue autour. Quand on ouvre la couverture, un rabat se déplie derrière la maison et devient le jardin qui descend jusqu'au lac, puis la maison se redresse, comme dans un vrai livre pop-up. La forêt pousse autour, la neige recouvre le bord des pages, et on peut faire le tour complet.
 
 ![La couverture, le côté rue, le côté lac et la nuit](apercu.jpg)
 
@@ -28,7 +28,7 @@ puis ouvrir <http://localhost:8000/sous-la-neige/> si la commande est lancée à
 | Glisser | tourner autour de la maison, sans limite |
 | `←` `→` | tourner d'un huitième de tour |
 | Molette ou deux doigts | zoomer |
-| Curseur « Lumière » | passer de l'aube à la nuit |
+| Curseur « Lumière » | passer de l'aube à la nuit ; c'est lui qui fait monter ou descendre le soleil et la lune |
 | Toucher une fenêtre ou la lanterne de l'atelier | l'allumer ou l'éteindre |
 | Toucher la neige ou la glace | appeler le chat |
 | Toucher le chat | il saute ou se roule dans la neige |
@@ -37,9 +37,10 @@ puis ouvrir <http://localhost:8000/sous-la-neige/> si la commande est lancée à
 ## Ce qu'on y voit
 
 - **La couverture** : l'arrière de la maison, vu d'un peu plus haut. Le chat dort en boule sur le toit.
-- **Côté rue** : un seul étage, le porche et son tas de bois, la couronne, le bac rayé, les hortensias séchés.
+- **Côté rue** : une petite route enneigée, avec ses traces de pneus, tourne vers la maison. De ce côté, un seul étage, le porche et son tas de bois, la couronne, le bac rayé, les hortensias séchés.
 - **Côté lac** : la maison a deux étages, avec le grand balcon blanc et la balancelle. Le jardin descend en pente douce, entre les murets de pierre et la clôture que le chat saute.
 - **Le lac** : tout est gelé et couvert de neige jusqu'à la forêt d'en face. Le chat court sur la glace et saute sur le ponton.
+- **La forêt** : des sapins et des arbres nus, de plus en plus pâles au loin. Ceux qui cacheraient la maison s'enfoncent dans la neige quand on tourne.
 - **L'atelier** : bardage bleu clair, porte blanche à deux battants, et un appentis à planches bleues et blanches.
 
 ## Contenu du dossier
@@ -60,7 +61,8 @@ Il n'y a aucune image dans la page : les pièces de papier, la couverture et le 
 | la lumière selon l'heure | `const SKY` |
 | la maison, l'atelier et les arbres | `function home()` |
 | la pente du jardin et le bord du lac | `const PROF`, `const yard`, `const wave` |
-| le lac, les collines et la forêt | `laque =`, `const loin` |
+| le lac et la rive d'en face | `laque =`, `const loin` |
+| la forêt, la route et la neige autour des pages | `const bois`, `const rue`, `const neige` |
 | la couverture | `function paintCover()` |
 | la taille du chat | `SIZE` |
 | ce que fait le chat | `class Cat` |
