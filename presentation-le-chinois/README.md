@@ -10,6 +10,8 @@ Présentation interactive en français sur la langue chinoise : une couverture e
 
 **En ligne :** <https://jujubemeow.github.io/personnel/presentation-le-chinois/>
 
+Sur un téléphone, on touche l'écran pour avancer. Si l'onglet manque de mémoire et se recharge, la version légère s'ouvre à la place : une image par étape, sans animation. Elle est aussi là : <https://jujubemeow.github.io/personnel/presentation-le-chinois/leger.html>
+
 **Sans Internet :** télécharger [`Le-chinois-hors-ligne.html`](Le-chinois-hors-ligne.html) (bouton « Download raw file » sur GitHub), puis l'ouvrir dans Chrome. Tout est dans ce fichier.
 
 Si on ouvre `index.html` directement par un double-clic, des effets manquent aux pages 1 et 7. Pour l'essayer sur son ordinateur, il faut un serveur :
@@ -57,13 +59,15 @@ Un clic sur un mot chinois ou sur sa prononciation le fait lire à voix haute. L
 presentation-le-chinois/
 ├── README.md
 ├── index.html                   textes, mise en page et animations
+├── leger.html                   version légère pour les téléphones
+├── leger/                       ses images, une par étape
 ├── img/
 ├── fonts/
 ├── apercu.jpg
 └── Le-chinois-hors-ligne.html   la présentation en un seul fichier
 ```
 
-Le fichier hors ligne est une copie de la version web : après une modification, il faut le refaire.
+Le fichier hors ligne et la version légère sont des copies de la version web : après une modification, il faut les refaire.
 
 ## Sources
 
