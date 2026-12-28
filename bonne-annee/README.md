@@ -1,6 +1,8 @@
-# Bonne année, mon ami !
+# Bonne année, mon ami ! (version Mexique)
 
 *Une carte de vœux pop-up en papier découpé, à ouvrir dans le navigateur*
+
+> **Version Mexique** : cette carte est destinée à un·e camarade de classe du Mexique.
 
 Une carte pour 2027, l'année du Mouton, avec un peu de Chine, un peu de Canada et un peu de Mexique. Quand on l'ouvre, un mouton, une bernache et un tatou se dressent sur la page du mot « ami » d'un petit dictionnaire : *Personne avec qui même le subjonctif devient drôle.*
 
@@ -29,7 +31,7 @@ puis ouvrir <http://localhost:8000/bonne-annee/> si la commande est lancée à l
 | `Entrée` ou `Espace` | ouvrir ou fermer, quand la carte est sélectionnée |
 | `Tab` | atteindre les boutons « Jour » et « Nuit » |
 
-De 19 h à 7 h, la carte s'affiche d'abord de nuit. Un carillon à vent tinte à l'ouverture, puis doucement tant que la carte reste ouverte. Le son commence au premier toucher. Si l'appareil demande moins d'animations, elles sont désactivées.
+La carte s'affiche toujours de jour au départ. Un carillon à vent tinte à l'ouverture, puis doucement tant que la carte reste ouverte. Le son commence au premier toucher. Si l'appareil demande moins d'animations, elles sont désactivées.
 
 ## Ce qu'on y voit
 
