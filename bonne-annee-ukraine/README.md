@@ -2,7 +2,7 @@
 
 *Une carte de vœux pop-up en papier découpé, à ouvrir dans le navigateur*
 
-> **Version Ukraine** : une carte simple et joyeuse pour la nouvelle année 2027. L'autre version est dans [`bonne-annee`](../bonne-annee/).
+> **Version Ukraine** : une carte simple et joyeuse pour la nouvelle année 2027.
 
 Quand on l'ouvre, une famille se dresse à côté d'une maison blanche, sur la page du mot « chez-soi » d'un petit dictionnaire : *L'endroit où l'on rit, où l'on danse et où l'on mange toujours trop !*
 
