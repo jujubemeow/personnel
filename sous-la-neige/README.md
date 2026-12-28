@@ -1,10 +1,10 @@
-# Sous la neige
+# Au bord du lac
 
 *Un livre animé en papier découpé, à ouvrir dans le navigateur*
 
-Une maison bleue et blanche en haut de sa pente enneigée, un ponton, un grand lac gelé, et un chat noir et blanc qui joue autour. Quand on ouvre la couverture, un rabat se déplie derrière la maison et devient le jardin qui descend jusqu'au lac, puis la maison se redresse, comme dans un vrai livre pop-up. La forêt pousse autour, la neige recouvre le bord des pages, et on peut faire le tour complet.
+Une maison bleue et blanche en haut de sa pente, un ponton, un grand lac, et un chat noir et blanc qui se promène autour. Le livre s'ouvre sur l'automne ; quand on secoue un arbre, l'hiver arrive en ondes autour de son pied, sans changer de page. La maison, les arbres et le lac restent exactement à leur place.
 
-![La couverture, le côté rue, le côté lac et la nuit](apercu.jpg)
+![La couverture, l'automne côté rue, un soir d'automne côté lac et l'hiver](apercu.jpg)
 
 ## Ouvrir le livre
 
@@ -22,26 +22,33 @@ puis ouvrir <http://localhost:8000/sous-la-neige/> si la commande est lancée à
 
 ## Commandes
 
+Il n'y a pas de boutons : tout se fait dans l'image.
+
 | Geste | Action |
 | --- | --- |
-| Bouton « Ouvrir le livre » / « Fermer le livre », ou tirer la couverture | ouvrir et fermer le livre |
+| Toucher la couverture ou la tirer | ouvrir le livre, qui s'ouvre aussi tout seul |
+| Toucher le titre, ou dézoomer jusqu'au bout | le refermer |
 | Glisser | tourner autour de la maison, sans limite |
-| `←` `→` | tourner d'un huitième de tour |
 | Molette ou deux doigts | zoomer |
-| Curseur « Lumière » | passer de l'aube à la nuit ; c'est lui qui fait monter ou descendre le soleil et la lune |
+| Secouer un arbre qui perd ses feuilles (le tenir et bouger de gauche à droite) | passer de l'automne à l'hiver |
+| Déplacer le soleil ou la lune | changer la lumière, de l'aube à la nuit |
+| Toucher le soleil ou la lune | passer au moment suivant de la journée |
 | Toucher une fenêtre ou la lanterne de l'atelier | l'allumer ou l'éteindre |
-| Toucher la neige ou la glace | appeler le chat |
-| Toucher le chat | il saute ou se roule dans la neige |
-| Toucher un arbre | le secouer |
+| Toucher le sol | appeler le chat |
+| Toucher le chat | il saute ou se roule par terre |
+
+Au clavier : `Entrée` ouvre le livre, `←` `→` tournent autour de la maison, `Tab` mène au titre, à la lumière et à l'arbre.
+
+Les saisons avancent dans l'ordre. Le printemps et l'été manquent encore : pour revoir l'automne après l'hiver, il faut refermer le livre et le rouvrir.
 
 ## Ce qu'on y voit
 
-- **La couverture** : l'arrière de la maison, vu d'un peu plus haut. Le chat dort en boule sur le toit.
-- **Côté rue** : une petite route enneigée, avec ses traces de pneus, tourne vers la maison. De ce côté, un seul étage, le porche et son tas de bois, la couronne, le bac rayé, les hortensias séchés.
-- **Côté lac** : la maison a deux étages, avec le grand balcon blanc et la balancelle. Le jardin descend en pente douce, entre les murets de pierre et la clôture que le chat saute.
-- **Le lac** : tout est gelé et couvert de neige jusqu'à la forêt d'en face. Le chat court sur la glace et saute sur le ponton.
-- **La forêt** : des sapins et des arbres nus, de plus en plus pâles au loin. Ceux qui cacheraient la maison s'enfoncent dans la neige quand on tourne.
-- **L'atelier** : bardage bleu clair, porte blanche à deux battants, et un appentis à planches bleues et blanches.
+- **L'automne** : les érables, les feuilles qui tombent, un canoë rouge au bord du ponton et le lac où tout se reflète. Sur l'autre rive, une silhouette se promène avec un panier et cueille, une autre l'accompagne, et des oies sauvages passent dans le ciel. La nuit, ils ont une petite lanterne.
+- **L'hiver** : la neige, les arbres nus et le lac gelé. Au loin, deux silhouettes dansent sur la glace.
+- **Côté rue** : un seul étage, le porche et son tas de bois, le bac rayé, les hortensias séchés.
+- **Côté lac** : la maison a deux étages, avec le grand balcon blanc. Le jardin descend en pente douce jusqu'au ponton.
+- **Le chat** : il court, saute et s'assoit. Il va sur la glace en hiver, mais jamais dans l'eau en automne.
+- **La couverture** : l'arrière de la maison, avec le chat endormi en boule sur le toit.
 
 ## Contenu du dossier
 
@@ -53,18 +60,23 @@ sous-la-neige/
 └── apercu.jpg
 ```
 
-Il n'y a aucune image dans la page : les pièces de papier, la couverture et le chat sont dessinés par le code de `index.html`.
+Le dossier garde son premier nom, « sous-la-neige », pour que l'adresse ne change pas.
+
+Il n'y a aucune image dans la page : les pièces de papier, la couverture, les silhouettes et le chat sont dessinés par le code de `index.html`.
 
 | Pour changer… | Chercher dans `index.html` |
 | --- | --- |
-| les couleurs du papier | `const C` |
+| les couleurs du papier | `const C` (hiver), `const AU` (automne) |
 | la lumière selon l'heure | `const SKY` |
-| la maison, l'atelier et les arbres | `function home()` |
+| l'ordre des saisons et leurs titres | `const SAISONS`, `PREMIERE` |
+| la maison, l'atelier et les arbres du jardin | `function home(A)` |
 | la pente du jardin et le bord du lac | `const PROF`, `const yard`, `const wave` |
-| le lac et la rive d'en face | `laque =`, `const loin` |
-| la forêt, la route et la neige autour des pages | `const bois`, `const rue`, `const neige` |
+| l'eau et ses reflets, la glace | `const eau`, `const laque` |
+| la forêt, l'autre rive, la route | `const foret`, `const lointain`, `const chemin` |
+| les arbres qui changent la saison | `const ARBRES` |
+| la danse sur la glace | `const POSES`, `const SUITE` |
+| la promenade au panier | `const CHEMIN` |
 | la couverture | `function paintCover()` |
-| la taille du chat | `SIZE` |
 | ce que fait le chat | `class Cat` |
 
 Les commentaires du code sont en chinois.
