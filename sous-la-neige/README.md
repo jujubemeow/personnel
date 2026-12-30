@@ -51,7 +51,7 @@ Le son démarre au premier toucher et s'arrête quand on referme le livre ou qu'
 - **L'hiver** : la neige, les hortensias emballés et le lac gelé, où deux silhouettes dansent. Une biche et son faon marchent vers la forêt et laissent leurs traces, devant la maison comme derrière.
 - **Côté rue** : un seul étage, le porche et son tas de bois, le bac rayé, les massifs.
 - **Côté lac** : la maison a deux étages, avec le grand balcon blanc. Le jardin descend en pente douce jusqu'au ponton et au canoë rouge.
-- **La lumière** : le soleil et la lune laissent sur l'eau une colonne de petites bandes de papier, qui les suit quand on les déplace.
+- **La lumière** : le soleil et la lune laissent sur l'eau une fine colonne de reflets, qui les suit quand on les déplace. Elle disparaît sous la pluie et quand on regarde le lac d'en haut.
 - **Le chat** : il court, saute, s'assoit et fait sa toilette. Il va sur la glace en hiver, mais jamais dans l'eau le reste de l'année. La nuit, si on le laisse tranquille, il monte dormir sur le toit, contre la cheminée, comme sur la couverture ; s'il pleut, il s'abrite.
 - **Les sons** : la pluie, l'eau, le vent et les feuilles, très doucement ; presque rien les nuits d'hiver. Ils sont fabriqués par le code, il n'y a aucun enregistrement.
 
