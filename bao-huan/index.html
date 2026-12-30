@@ -486,7 +486,7 @@ async function last(cs){
 async function melt(){
   act=4;busy=true;shut();vis();sel=null;marks();const cs=$('board').offsetWidth/6;
   [...$('th').children].forEach((g,i)=>tween(0,1,2600+i%7*260,t=>{g.setAttribute('transform',`translate(${Math.sin(i)*26*t} ${t*t*820})`);g.style.opacity=1-clamp(t*1.500-.5)},t=>t));
-  tween(1,0,3000,t=>{$('cr').style.opacity=t;document.querySelectorAll('.husk,.bit').forEach(e=>e.style.opacity=t)});tween(U.A,0,6000,t=>U.A=t);tween(U.X,0,5000,t=>U.X=t);tween(0,1,11000,t=>U.D=t,t=>t);tween(1,0,4500,t=>$('props').style.opacity=$('past').style.opacity=t);[...$('tray').children].forEach((t,i)=>setTimeout(()=>t.classList.add('gone'),i*150));
+  tween(1,0,3000,t=>{$('cr').style.opacity=t;document.querySelectorAll('.husk,.bit').forEach(e=>e.style.opacity=t)});tween(U.A,0,6000,t=>U.A=t);tween(U.X,0,5000,t=>U.X=t);tween(0,1,11000,t=>U.D=t,t=>t);if(!gl)tween(1,0,3500,t=>$('gl').style.opacity=t).then(()=>{flat(true);tween(0,1,3000,t=>$('gl').style.opacity=t)});tween(1,0,4500,t=>$('props').style.opacity=$('past').style.opacity=t);[...$('tray').children].forEach((t,i)=>setTimeout(()=>t.classList.add('gone'),i*150));
   $('yi').style.opacity=$('xi').style.opacity=$('inc').style.opacity=$('frame').style.opacity=0;spirits(0);$('haze').style.transition='opacity 9s';$('haze').style.opacity=.55;if(tvg)tvg.gain.setTargetAtTime(0,ac.currentTime,1.500);
   const r=seeded(61);r();
   setTimeout(async()=>{const q=[];for(const i of away){                      // 没了的辣椒，也都还在土里
@@ -516,7 +516,7 @@ function place(){
   const W=innerWidth,H=innerHeight,q=k=>k+'px',w0=Math.min(W,H*.636,720),u=w0/1000,x0=(W-w0)/2,y0=Math.max(-14*u,Math.min(14,H*.012-14*u)),px=k=>x0+k*u,py=k=>y0+k*u,s=752*u,x=px(124),y=py(260),bh=clamp(H*.128,64,108),by=H-bh,top=py(1140);
   area={x:px(40),y:top+6,w:920*u,h:by-top-10};G={x,y,s};
   const box=(e,a,b,w,h)=>Object.assign($(e).style,{left:q(a),top:q(b),width:q(w),height:q(h)});
-  box('frame',px(0),py(0),w0,1140*u);box('board',x,y,s,s);
+  if(!gl)flat();box('frame',px(0),py(0),w0,1140*u);box('board',x,y,s,s);
   const n=area.h>w0*.36?3:6,ts=n===3?Math.min(area.w/3.300,area.h/2.360):Math.min(area.w/6.500,area.h*.92),gx=ts*(n===3?.12:.06),gy=ts*.20,tw=ts*n+gx*(n-1),th=ts*(6/n)+gy*(6/n-1);Object.assign($('tray').style,{gridTemplateColumns:`repeat(${n},${ts}px)`,gap:`${gy}px ${gx}px`,left:q(area.x+(area.w-tw)/2),top:q(area.y+Math.max(0,(area.h-th)*.42))});
   Object.assign($('undo').style,{left:q(Math.max(2,x0)),bottom:'6px'});const ch=bh*.94;box('yi',Math.min(W-6,x0+w0-4)-ch*.85,H-ch-4,ch*.85,ch);
   Object.assign($('say').style,{left:q(Math.max(0,x0-40)),right:q(Math.max(0,x0-40)),top:q(area.y),height:q(Math.max(area.h,90))});const xs=Math.min(area.h*1.300,w0*.62);box('xi',W/2-xs/2,area.y+area.h/2-xs/2,xs,xs);
@@ -533,6 +533,9 @@ function place(){
 let sec=3*3600+33*60;const hands=()=>{if($('hm')){$('hm').style.transform=`rotate(${sec/10}deg)`;$('hh').style.transform=`rotate(${sec/120}deg)`}};setInterval(()=>{if(act<3&&!(half>=1)){sec-=20;hands()}},1000);
 const K1=1.290;                                   // 小药包的高宽比
 const seat=()=>{const a=area,low=a.h<110,ds=Math.min(a.h*(low?.94:.56),a.w*(low?.20:.265),108),ps=ds*.60,pg=ps*1.140,W=ds*1.180+pg*2+ps,x=a.x+(a.w-W)/2;return{ds,dx:x+ds/2,dy:a.y+a.h*(low?.47:.42),ps,ph:ps*K1,pg,px:x+ds*1.180+ps/2}};
+/* 没有 WebGL 的浏览器：黄符、柜门、土，都用不动的底子 */
+function flat(soil=U.D>0){const z=G.s*7/6,f='radial-gradient(ellipse 70% 55% at 50% 38%,#5a3a28,#2a1810 70%,#120a07)';
+  $('gl').style.background=soil?f:`url(${window.FU}) ${G.x+G.s/2-z/2}px ${G.y+G.s/2-z/2}px/${z}px ${z}px no-repeat,linear-gradient(90deg,#0000 calc(50% - 2px),#0a0302 calc(50% - 2px) calc(50% + 2px),#0000 calc(50% + 2px)) 0 ${G.y+G.s}px no-repeat,radial-gradient(ellipse 80% 60% at 50% 40%,#0000,#0a0302c0),repeating-linear-gradient(#3a0f0b 0 5px,#4a150f 5px 9px,#33100b 9px 16px,#451410 16px 21px)`}
 let rz;addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(place,80)});
 
 /* ---------- 油桌子、黄符、往下沉的烟；最后烧掉，底下是土 ---------- */
