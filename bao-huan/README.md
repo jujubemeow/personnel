@@ -4,7 +4,7 @@
 
 Une maison ordinaire en Chine, dans les années 1980. Devant l'autel rouge, un guérisseur vend des pilules censées changer une fille en garçon. En chinois, le dicton 酸儿辣女 associe l'acide aux garçons et le piment aux filles : ici, on lui demande donc d'échanger un piment contre un abricot vert. Le sudoku est la cérémonie, les six pilules sont le remède, et la suite montre ce que cela coûte à l'enfant et à sa mère.
 
-Il n'y a aucun personnage à l'image, seulement des objets : un bol retourné, des soucoupes, un calendrier, une paire de souliers rouges en toile.
+Il n'y a aucun personnage à l'image, seulement des objets : un bol retourné, des soucoupes, un calendrier, une paire de souliers rouges brodés.
 
 ![Le guérisseur annonce ses règles, le sachet de pilules, le fruit ouvert et les larmes, les souliers rouges près de l'enfant](apercu.jpg)
 
