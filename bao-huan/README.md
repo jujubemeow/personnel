@@ -6,7 +6,7 @@ Une maison ordinaire en Chine, dans les années 1980. Devant l'autel rouge, un g
 
 Il n'y a aucun personnage à l'image, seulement des objets : un bol retourné, des soucoupes, un calendrier, une paire de souliers rouges brodés.
 
-![Le guérisseur annonce ses règles, le sachet de pilules, le fruit ouvert et les larmes, les souliers rouges près de l'enfant](apercu.jpg)
+![Le guérisseur annonce ses règles, le sachet de pilules, la bannière de remerciement, le fruit ouvert et les larmes, les souliers rouges près de l'enfant](apercu.jpg)
 
 > L'œuvre parle de la préférence pour les garçons, de médicaments pris sous la contrainte et du rejet d'un enfant intersexe.
 
@@ -35,7 +35,7 @@ puis ouvrir <http://localhost:8000/bao-huan/> si la commande est lancée à la r
 | Ouvrir le fruit | le tirer vers la gauche ou la droite, ou le toucher plusieurs fois |
 | La famille veut que tout devienne acide | toucher les autres cases, ou refuser avec « 不换了 » |
 
-L'étiquette « 规矩 » (les règles), en haut à gauche, rappelle les consignes. La flèche en bas à gauche annule le dernier geste. Si l'appareil demande moins d'animations, elles sont réduites.
+L'étiquette « 规矩 » (les règles), en haut à gauche, rappelle les consignes. La flèche en bas à gauche annule le dernier geste. Si l'appareil demande moins d'animations, elles sont réduites. Si le navigateur ferme la page tout seul, elle reprend à la même étape ; un rechargement volontaire recommence tout.
 
 ## Ce qui est écrit
 
@@ -47,6 +47,9 @@ L'étiquette « 规矩 » (les règles), en haut à gauche, rappelle les consign
 | 辣换酸，二百块；酸换辣，没人问。 | Du piment à l'acide, deux cents yuans ; de l'acide au piment, personne ne demande. | le sachet |
 | 当妈的不想吃。 | La mère ne veut pas en prendre. | |
 | 苦也得咽，都是为它好。 | Même amer, il faut avaler, c'est pour son bien. | la belle-mère |
+| 药到辣除 | « Le remède arrive, le piment s'en va », d'après la formule 药到病除 (le remède arrive, le mal s'en va). | la bannière offerte par la famille |
+| 生男生女都一样 | Garçon ou fille, c'est pareil. | la télévision, un slogan officiel de l'époque |
+| 生男生男都一样 | Garçon ou garçon, c'est pareil. | la télévision, une fois le remède « efficace » |
 | 造孽，生出个怪物。 | Quel malheur, elle a mis au monde un monstre. | la grand-mère |
 | 都怪她，肚子不争气。 | C'est sa faute, son ventre n'est bon à rien. | le père |
 | 当妈的抹了把泪，说是辣的。 | La mère s'essuie les yeux et dit que c'est le piment. | |
@@ -91,4 +94,5 @@ Selon la presse chinoise, les produits vendus sous le nom de *zhuantaiwan* (转�
 ## Polices
 
 - [Yuji Boku](https://fonts.google.com/specimen/Yuji+Boku) (licence OFL), pour l'enseigne et les inscriptions de l'autel
+- [Ma Shan Zheng](https://fonts.google.com/specimen/Ma+Shan+Zheng) (licence OFL), pour la bannière
 - Noto Serif CJK et Noto Sans CJK (licence OFL), pour les caractères imprimés et comme point de départ des écritures à la main
