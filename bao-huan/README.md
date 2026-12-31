@@ -4,9 +4,9 @@
 
 Une maison ordinaire en Chine, dans les années 1980. Devant l'autel rouge, un guérisseur vend des pilules censées changer une fille en garçon. En chinois, le dicton 酸儿辣女 associe l'acide aux garçons et le piment aux filles : ici, on lui demande donc d'échanger un piment contre un abricot vert. Le sudoku est la cérémonie, les six pilules sont le remède, et la suite montre ce que cela coûte à l'enfant et à sa mère.
 
-Il n'y a aucun personnage à l'image, seulement des objets : un bol retourné, des soucoupes, un calendrier, une paire de souliers rouges brodés.
+Il n'y a aucun personnage à l'image, seulement des objets : un bol retourné, des soucoupes, une vieille télévision, un calendrier, une paire de souliers rouges brodés.
 
-![Le guérisseur annonce ses règles, le sachet de pilules, la bannière de remerciement, le fruit ouvert et les larmes, les souliers rouges près de l'enfant](apercu.jpg)
+![Le guérisseur annonce ses règles, le sachet de pilules, la bannière de remerciement, le fruit que l'on ouvre et ses fils qui s'étirent, les souliers rouges près de l'enfant](apercu.jpg)
 
 > L'œuvre parle de la préférence pour les garçons, de médicaments pris sous la contrainte et du rejet d'un enfant intersexe.
 
@@ -32,7 +32,7 @@ puis ouvrir <http://localhost:8000/bao-huan/> si la commande est lancée à la r
 | Une case refuse l'offrande | c'est la place d'un piment : elle reste vide |
 | Tout est en place | toucher le bol retourné |
 | Donner le remède | toucher la soucoupe de pilules, une pilule à la fois |
-| Ouvrir le fruit | le tirer vers la gauche ou la droite, ou le toucher plusieurs fois |
+| Ouvrir le fruit | le tirer vers la gauche ou la droite, ou le toucher plusieurs fois ; les fils entre les deux moitiés s'étirent et cassent un à un |
 | La famille veut que tout devienne acide | toucher les autres cases, ou refuser avec « 不换了 » |
 
 L'étiquette « 规矩 » (les règles), en haut à gauche, rappelle les consignes. La flèche en bas à gauche annule le dernier geste. Si l'appareil demande moins d'animations, elles sont réduites. Si le navigateur ferme la page tout seul, elle reprend à la même étape ; un rechargement volontaire recommence tout.
@@ -71,19 +71,20 @@ bao-huan/
 ├── g/            objets et décor
 ├── t/            phrases manuscrites
 ├── lines.js      taille et lecture de chaque phrase
-├── tex.js        papier du talisman
+├── tex.js        toile, mur, placard et sol de terre
 ├── cry.js        pleurs du bébé
 └── apercu.jpg
 ```
 
-Les objets, le papier et les écritures ont été dessinés par du code, sans photo. Les pleurs et les autres sons sont synthétisés, il n'y a aucun enregistrement.
+Les objets, la toile et le décor viennent d'images générées avec Midjourney et Nano Banana, puis détourées, retouchées et assemblées par du code. Les écritures, les billets et la bannière sont dessinés par du code. Les pleurs et les autres sons sont synthétisés, il n'y a aucun enregistrement.
 
 | Pour changer… | Chercher dans `index.html` |
 | --- | --- |
 | la grille | `SOL`, `GIV` |
 | les règles du guérisseur | `function how()` |
 | les pilules et les répliques | `GREEN`, `WORD` |
-| l'ouverture du fruit et les larmes | `async function pry()`, `async function weep(` |
+| l'ouverture du fruit et les larmes | `FIB` (les fils), `async function pry()`, `async function weep(` |
+| la pièce et le placard | `function room()`, `function place()` |
 | la fin et les souliers | `async function melt()`, `async function mama(` |
 | l'effet vieux téléviseur | `#tv` |
 
