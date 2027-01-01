@@ -1,10 +1,10 @@
-# Bonne année, mon ami ! (version Mexique)
+# Bonne année ! (version Mexique)
 
 *Une carte de vœux pop-up en papier découpé, à ouvrir dans le navigateur*
 
-> **Version Mexique** : cette carte est destinée à un·e camarade de classe du Mexique.
+> **Version Mexique** : carte de vœux pour la nouvelle année 2027.
 
-Une carte pour 2027, l'année du Mouton, avec un peu de Chine, un peu de Canada et un peu de Mexique. Quand on l'ouvre, un mouton, une bernache et un tatou se dressent sur la page du mot « ami » d'un petit dictionnaire : *Personne avec qui même le subjonctif devient drôle.*
+Une carte pour 2027, l'année du Mouton, avec un peu de Chine, un peu de Canada et un peu de Mexique. Quand on l'ouvre, un mouton, une bernache et un tatou se dressent sur une page de petit dictionnaire.
 
 ## Ouvrir la carte
 
@@ -53,7 +53,7 @@ Il n'y a aucune image ni aucun fichier son : les dessins sont tracés par le cod
 | --- | --- |
 | les couleurs | `var K` |
 | le mouton, la bernache, le tatou | `goatArt`, `gooseArt`, `armaArt` |
-| le texte de la page « ami » | `var front` |
+| le texte de la page | `var front` |
 | la couverture | `var cover`, `var plaque`, `var year` |
 | les onglets | `function tabArt` |
 | le carillon | `var NOTES`, `function strike` |
