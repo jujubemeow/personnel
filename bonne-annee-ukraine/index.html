@@ -64,10 +64,11 @@ var tb=new T.Mesh(new T.PlaneGeometry(118,118),new T.MeshLambertMaterial({map:ct
 function frame(c,w,h,col,r){c.fillStyle=col;var n=Math.round(w/(r*2)),m=Math.round(h/(r*2)),i;for(i=0;i<=n;i++){c.beginPath();c.arc(i*w/n,0,r*1.12+J(3),0,7);c.arc(i*w/n,h,r*1.12+J(3),0,7);c.fill()}for(i=0;i<=m;i++){c.beginPath();c.arc(0,i*h/m,r*1.12+J(3),0,7);c.fill();c.beginPath();c.arc(w,i*h/m,r*1.12+J(3),0,7);c.fill()}}
 var front=mk(1200,1120,function(c,w,h){c.fillStyle=K.cream;c.fillRect(0,0,w,h);frame(c,w,h,K.blue,34);
  tx(c,'chez-soi',92,590,190,K.blue,'Londrina Solid',560);
- tx(c,'L\u2019endroit où l\u2019on rit, où l\u2019on danse',92,700,68,K.ink,'Mansalva',820);
- tx(c,'et où l\u2019on mange toujours trop !',92,795,68,K.ink,'Mansalva',900);
- tx(c,'Plein de bonheur à toi et à toute ta famille !',600,935,58,K.ink,'Mansalva',980,'center');
- tx(c,'З Новим роком!',340,1045,62,K.blue,'Caveat',430,'center');tx(c,'¡Feliz año!',840,1045,62,K.red,'Caveat',360,'center');
+ tx(c,'L\u2019endroit où l\u2019on rit, où l\u2019on danse',92,685,66,K.ink,'Mansalva',820);
+ tx(c,'et où l\u2019on mange toujours trop !',92,775,66,K.ink,'Mansalva',900);
+ tx(c,'Lana, plein de bonheur à toi et à toute ta famille !',600,885,56,K.ink,'Mansalva',1000,'center');
+ tx(c,'З Новим роком!',340,972,62,K.blue,'Caveat',430,'center');tx(c,'¡Feliz año!',840,972,62,K.red,'Caveat',360,'center');
+ tx(c,'Yuehan',1070,1058,68,K.blue,'Mansalva',400,'right');
 },.7);
 function sky(night){return mk(1200,1120,function(c,w,h){c.fillStyle=night?'#26398F':'#8CC3E3';c.fillRect(0,0,w,h);var i;
  if(night){for(i=0;i<30;i++)star(c,90+R()*1020,280+R()*620,6+R()*9,i%3?K.cream:K.pink,4);burst(c,560,440,110,K.pink);burst(c,730,600,80,'#7FD0C0');burst(c,980,600,95,'#FF8A5C')}
