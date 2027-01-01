@@ -8,9 +8,9 @@ Une maison bleue et blanche en haut de sa pente, un ponton, un grand lac, et un 
 
 ## Ouvrir le livre
 
-**En ligne :** <https://jujubemeow.github.io/personnel/sous-la-neige/>
+**En ligne :** <https://jujubemeow.github.io/personnel/au-bord-du-lac/>
 
-Le livre marche sur ordinateur et sur téléphone. Il a besoin de WebGL, la 3D du navigateur. Si un message le signale à l'ouverture, il faut activer l'accélération matérielle dans les réglages du navigateur, puis le relancer.
+Le livre marche sur ordinateur et sur téléphone. Il a besoin de WebGL, la 3D du navigateur. Sur un appareil lent, l'image devient un peu moins fine, mais le livre s'ouvre à la même vitesse. Si un message signale que la 3D manque, il faut activer l'accélération matérielle dans les réglages du navigateur, puis le relancer.
 
 Pour l'essayer sur son ordinateur :
 
@@ -18,7 +18,7 @@ Pour l'essayer sur son ordinateur :
 python3 -m http.server 8000
 ```
 
-puis ouvrir <http://localhost:8000/sous-la-neige/> si la commande est lancée à la racine du dépôt.
+puis ouvrir <http://localhost:8000/au-bord-du-lac/> si la commande est lancée à la racine du dépôt.
 
 ## Commandes
 
@@ -58,14 +58,14 @@ Le son démarre au premier toucher et s'arrête quand on referme le livre ou qu'
 ## Contenu du dossier
 
 ```text
-sous-la-neige/
+au-bord-du-lac/
 ├── README.md
 ├── index.html            textes, dessins, animations et sons
 ├── three.module.min.js   bibliothèque 3D
 └── apercu.jpg
 ```
 
-Le dossier garde son premier nom, « sous-la-neige », pour que l'adresse ne change pas.
+Le dossier s'appelait d'abord « sous-la-neige ». Ce dossier existe toujours à côté, avec une seule petite page qui mène à la nouvelle adresse : les anciens liens marchent encore.
 
 Il n'y a aucune image dans la page : les pièces de papier, la couverture, les silhouettes et le chat sont dessinés par le code de `index.html`.
 
@@ -94,4 +94,6 @@ Les commentaires du code sont en chinois.
 ## Bibliothèque et police
 
 - [three.js](https://threejs.org) r170 (licence MIT)
-- [EB Garamond](https://fonts.google.com/specimen/EB+Garamond) (licence OFL), chargée depuis Google Fonts
+- [EB Garamond](https://fonts.google.com/specimen/EB+Garamond) (licence OFL), réduite aux lettres utiles et jointe à la page
+
+La page ne demande rien à un autre site, sauf si la copie de three.js du dossier ne se charge pas : elle essaie alors jsDelivr.
